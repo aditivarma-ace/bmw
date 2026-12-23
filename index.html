@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BMW | Sheer Driving Pleasure</title>
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --surface: #14181f;
+      --text: #f5f7fa;
+      --muted: #a6b0be;
+      --bmw-blue: #1c69d4;
+      --accent: #3b82f6;
+      --border: rgba(255, 255, 255, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 6%;
+      background: rgba(11, 13, 16, 0.85);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      font-size: 1.1rem;
+    }
+
+    .roundel {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      background: conic-gradient(
+        var(--bmw-blue) 0deg 90deg,
+        #fff 90deg 180deg,
+        var(--bmw-blue) 180deg 270deg,
+        #fff 270deg 360deg
+      );
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      margin-left: 24px;
+      font-size: 0.95rem;
+      opacity: 0.85;
+    }
+
+    nav a:hover {
+      opacity: 1;
+      color: var(--accent);
+    }
+
+    .hero {
+      padding: 96px 6% 80px;
+      background:
+        radial-gradient(circle at 80% 20%, rgba(28, 105, 212, 0.35), transparent 50%),
+        linear-gradient(180deg, #10141c 0%, var(--bg) 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      line-height: 1.15;
+      max-width: 18ch;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 56ch;
+      margin-bottom: 28px;
+      font-size: 1.05rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 8px;
+      background: var(--bmw-blue);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: var(--accent);
+    }
+
+    section {
+      padding: 64px 6%;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 24px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      color: #93c5fd;
+      background: rgba(28, 105, 212, 0.18);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      margin-bottom: 8px;
+      font-size: 1.25rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .booking {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      max-width: 680px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    #status {
+      margin-top: 12px;
+      color: #86efac;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      padding: 28px 6%;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <span class="roundel" aria-hidden="true"></span>
+      <span>BMW</span>
+    </div>
+    <nav>
+      <a href="#models">Models</a>
+      <a href="#tech">Technology</a>
+      <a href="#test-drive">Test Drive</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Experience sheer driving pleasure.</h1>
+      <p>
+        Discover BMW vehicles engineered for precision handling, all-electric
+        mobility, and motorsport-inspired M performance.
+      </p>
+      <a class="btn" href="#test-drive">Book a Test Drive</a>
+    </section>
+
+    <section id="models">
+      <h2>Featured Models</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">Sedan</span>
+          <h3>BMW 3 Series</h3>
+          <p>Balanced dynamics, refined interior craftsmanship, and everyday versatility.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Electric SAV</span>
+          <h3>BMW iX</h3>
+          <p>Long-range electric travel, a lounge-like cabin, and next-gen iDrive tech.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Performance</span>
+          <h3>BMW M4 Competition</h3>
+          <p>Track-tuned chassis, sharper response, and high-output M engineering.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="tech">
+      <h2>Core Highlights</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>xDrive AWD</h3>
+          <p>Intelligent all-wheel drive for confident traction in changing conditions.</p>
+        </div>
+        <div class="card">
+          <h3>Curved Display</h3>
+          <p>Seamless digital instrumentation and touch controls angled toward the driver.</p>
+        </div>
+        <div class="card">
+          <h3>Fast Charging</h3>
+          <p>High-power charging support designed to minimize downtime on road trips.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="test-drive">
+      <h2>Book a Test Drive</h2>
+      <form class="booking" id="bookingForm">
+        <div class="form-row">
+          <input type="text" id="name" placeholder="Your name" required />
+          <input type="tel" id="phone" placeholder="Phone number" required />
+        </div>
+        <div class="form-row">
+          <select id="model" required>
+            <option value="">Select a model</option>
+            <option value="BMW 3 Series">BMW 3 Series</option>
+            <option value="BMW iX">BMW iX</option>
+            <option value="BMW M4 Competition">BMW M4 Competition</option>
+          </select>
+          <input type="date" id="date" required />
+        </div>
+        <button class="btn" type="submit">Submit Request</button>
+        <p id="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    Demo Showcase Page — BMW is a registered trademark.
+  </footer>
+
+  <script>
+    const form = document.getElementById("bookingForm");
+    const statusEl = document.getElementById("status");
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const model = document.getElementById("model").value;
+      const date = document.getElementById("date").value;
+
+      statusEl.textContent = `Test drive request recorded for ${name} (${model} on ${date}).`;
+      form.reset();
+    });
+  </script>
+</body>
+</html>
